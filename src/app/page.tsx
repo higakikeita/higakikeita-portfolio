@@ -30,7 +30,7 @@ export default function Home() {
               Cloud Security & DevOps Engineer
             </h1>
             <p className="text-xl md:text-2xl text-slate-300 mb-8">
-              Sysdig CSE | Kubernetes | Terraform | Security
+              Senior Customer Solutions Engineer, Sysdig | Kubernetes | Terraform | Security
             </p>
             <div className="flex justify-center gap-4">
               <a
@@ -63,7 +63,7 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-12">
             <div className="text-slate-300 space-y-4">
               <p className="text-lg">
-                Customer Success Engineer at Sysdig Japan, specializing in cloud-native security, Kubernetes, and DevSecOps.
+                Senior Customer Solutions Engineer at Sysdig Japan, specializing in cloud-native security, Kubernetes, and DevSecOps.
               </p>
               <p>
                 I work with enterprise customers including IIJ, SCSK, and Square Enix to implement comprehensive security solutions
@@ -84,6 +84,25 @@ export default function Home() {
                   ))}
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Awards Section */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl font-bold text-white mb-12 text-center">Awards</h2>
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div className="bg-slate-800 p-8 rounded-lg">
+              <div className="text-4xl mb-4">🏆</div>
+              <h3 className="text-2xl font-bold text-white mb-2">Japan AWS Top Engineers</h3>
+              <p className="text-slate-300">2023 / 2024 / 2025 (Services)</p>
+            </div>
+            <div className="bg-slate-800 p-8 rounded-lg">
+              <div className="text-4xl mb-4">🏆</div>
+              <h3 className="text-2xl font-bold text-white mb-2">Google Cloud Partner Top Engineer</h3>
+              <p className="text-slate-300">2024 / 2025</p>
             </div>
           </div>
         </div>
@@ -222,7 +241,7 @@ export default function Home() {
                 <span className="text-blue-400 font-semibold">2023 -</span>
               </div>
               <div className="flex-1 bg-slate-800 p-6 rounded-lg">
-                <h3 className="text-xl font-bold text-white mb-2">Customer Success Engineer</h3>
+                <h3 className="text-xl font-bold text-white mb-2">Senior Customer Solutions Engineer</h3>
                 <p className="text-blue-400 mb-3">Sysdig Japan</p>
                 <p className="text-slate-300">
                   Enterprise customer support for cloud-native security solutions. Working with major clients including IIJ, SCSK, and Square Enix on Kubernetes security, observability, and compliance.

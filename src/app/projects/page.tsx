@@ -15,9 +15,38 @@ const projects: Project[] = [
     description: "Event-driven Terraform drift detector with Falco integration. Real-time monitoring of AWS CloudTrail events to detect manual infrastructure changes that bypass IaC workflows. Provides instant alerts when resources deviate from Terraform state, with security context including user identity and source information. Features multi-channel alerting (Slack, Discord, webhooks) and runs as standalone or Kubernetes sidecar.",
     tech: ["Go", "Terraform", "Falco", "AWS CloudTrail", "Kubernetes", "Security", "DevOps", "IaC"],
     github: "https://github.com/higakikeita/tfdrift-falco",
-    stars: 6,
+    stars: 25,
   },
-  // TODO: 他のOSSプロジェクトを追加
+  {
+    name: "remedify",
+    description: "脆弱性スキャン結果（Trivy / Grype / Sysdigなど）を、決定論的でOS固有の修正計画・コマンド・backport説明・Ansible playbook・MCPサーバーへ変換するツール。",
+    tech: ["Python", "Vulnerability Management", "Trivy", "Grype", "MCP", "Ansible"],
+    github: "https://github.com/higakikeita/remedify",
+  },
+  {
+    name: "whyq",
+    description: "OSSプロジェクト。詳細はGitHubリポジトリを参照。",
+    tech: ["OSS"],
+    github: "https://github.com/higakikeita/whyq",
+  },
+  {
+    name: "will-be-prompt-injected",
+    description: "AIエージェントへのプロンプトインジェクションをテーマにしたOSS。中心命題「AIエージェントのセキュリティは、モデルの判断ではなく、権限と実行の設計である」の実践。",
+    tech: ["AI Agent Security", "Prompt Injection", "MCP"],
+    github: "https://github.com/higakikeita/will-be-prompt-injected",
+  },
+  {
+    name: "k8s-attack-runtime-security-lab",
+    description: "攻撃して学ぶKubernetes Runtime Securityの実験ラボ。",
+    tech: ["Kubernetes", "Runtime Security", "Falco"],
+    github: "https://github.com/higakikeita/k8s-attack-runtime-security-lab",
+  },
+  {
+    name: "prempti (falcosecurity)",
+    description: "FalcoエコシステムのOSS Premptiへの関与。AIエージェントの実行をランタイムで観測・防御する取り組み。",
+    tech: ["Falco", "eBPF", "AI Agent Security"],
+    github: "https://github.com/falcosecurity/prempti",
+  },
 ];
 
 export default function Projects() {
