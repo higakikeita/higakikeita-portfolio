@@ -11,10 +11,58 @@ interface Publication {
 
 const publications: Publication[] = [
   {
-    title: "Falco実践ガイドシリーズ",
+    title: "OWASP AI Agentic Top10に準拠するクラウドネイティブなガードレールの実践",
+    role: "著者",
+    publisher: "技術書典21",
+    year: 2026,
+    description: "OWASP AI Agentic Top 10に準拠するクラウドネイティブなガードレールの実践をまとめた技術書。",
+    link: "https://techbookfest.org/product/em3nB6H0QHMaTJbRFTY7pM"
+  },
+  {
+    title: "攻撃して学ぶKubernetes Runtime Security",
     role: "著者",
     publisher: "Zenn Book",
-    year: 2024,
+    year: 2026,
+    description: "攻撃シナリオを通じてKubernetesランタイムセキュリティを学ぶ実践書。",
+    link: "https://zenn.dev/keitah0322/books/k8s-attack-runtime-security"
+  },
+  {
+    title: "Falcoの進化と次世代Runtime",
+    role: "著者",
+    publisher: "Zenn Book",
+    year: 2026,
+    description: "Falcoの進化と次世代ランタイムセキュリティの方向性を解説。",
+    link: "https://zenn.dev/keitah0322/books/falco-evolution-nextgen-runtime"
+  },
+  {
+    title: "Falcoルールチューニング完全ガイド",
+    role: "著者",
+    publisher: "Zenn Book",
+    year: 2026,
+    description: "Falcoルールのチューニングを実践的に解説する完全ガイド。",
+    link: "https://zenn.dev/keitah0322/books/falco-rule-tuning-guide"
+  },
+  {
+    title: "OpenCTI & OpenAEV完全ガイド",
+    role: "著者",
+    publisher: "Zenn Book",
+    year: 2026,
+    description: "脅威インテリジェンス基盤OpenCTIとOpenAEVの完全ガイド。",
+    link: "https://zenn.dev/keitah0322/books/opencti-guide"
+  },
+  {
+    title: "StratoShark入門",
+    role: "著者",
+    publisher: "Zenn Book",
+    year: 2025,
+    description: "StratoSharkの入門書。",
+    link: "https://zenn.dev/keitah0322/books/stratoshark-intro"
+  },
+  {
+    title: "Falco実践シリーズ",
+    role: "著者",
+    publisher: "Zenn Book",
+    year: 2025,
     description: "クラウドネイティブランタイムセキュリティツールFalcoの実践的な使い方を解説。Sysdig CSEとしての実務経験をもとに、実際の顧客環境で発生したインシデント事例や、Falcoルールのカスタマイズ、運用ノウハウを詳しく紹介。Kubernetes環境でのセキュリティ監視を実装したいエンジニア必読の一冊。",
     link: "https://zenn.dev/keitah0322/books/falco-practice-series"
   },

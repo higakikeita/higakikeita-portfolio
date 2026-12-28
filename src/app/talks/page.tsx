@@ -12,7 +12,55 @@ interface Talk {
 
 const talks: Talk[] = [
   {
-    title: "AI Security Conference",
+    title: "OWASP AI Agentic Top10に準拠するクラウドネイティブなガードレールの実践",
+    event: "CloudNative Days Winter 2026",
+    date: "2026-11",
+    type: "Conference",
+    description: "OWASP AI Agentic Top 10に準拠したクラウドネイティブなガードレールの実践。AIエージェントの権限と実行をどう設計し、検知・防御するか。",
+    slides: "https://speakerdeck.com/keitah/cndw2026-agentic-guardrails"
+  },
+  {
+    title: "AIエージェントの一手は誰も見ていない",
+    event: "ServerlessDays Tokyo 2026",
+    date: "2026-09",
+    type: "Conference",
+    description: "Falco拡張OSS PremptiとeBPFでサーバーレス実行基盤を二層防御する。AIエージェントの実行をランタイムで観測・検知するアプローチ。",
+    slides: "https://speakerdeck.com/keitah/ai-ejento-no-ichite-ha-dare-mo-mi-te-inai-falco-kakuchou-oss-prempti-to-ebpf-de-saba-resu-jikkou-kiban-o-nisou-bougyo-suru"
+  },
+  {
+    title: "Your AI Agent Will Be Prompt-Injected",
+    event: "OWASP NZ Day 2026",
+    date: "2026-09",
+    type: "Conference",
+    description: "Runtime detection and defense for MCP-based systems. AI agent security is a problem of authority and execution design, not model judgment.",
+    slides: "https://speakerdeck.com/keitah/your-ai-agent-will-be-prompt-injected-runtime-detection-and-defense-for-mcp-based-systems"
+  },
+  {
+    title: "Live Demo: Event-Driven Terraform Drift Detection With Falco",
+    event: "Open Source Summit Korea 2026",
+    date: "2026-08",
+    type: "Conference",
+    description: "TFDrift-Falcoによるイベント駆動型Terraformドリフト検知のライブデモ。IaCを経由しない手動変更をFalcoでリアルタイムに検知する。",
+    slides: "https://osskorea2026.sched.com/event/2P8Ir"
+  },
+  {
+    title: "SREはどこまでやるのか？",
+    event: "SRE NEXT 2026",
+    date: "2026-07",
+    type: "Conference",
+    description: "セキュリティの民主化時代の運用再設計とライフサイクル。SREとセキュリティの境界をどう引くか。",
+    slides: "https://speakerdeck.com/keitah/sre-ha-doko-made-yaru-no-ka-sekyuriti-no-minshuka-jidai-no-unyou-saisekkei-raifusaikuru"
+  },
+  {
+    title: "Build・Ship・Runで考えるサプライチェーン防御",
+    event: "Findy connpass",
+    date: "2026-06",
+    type: "Webinar",
+    description: "Build・Ship・Runの各フェーズで考えるソフトウェアサプライチェーン防御の実践。",
+    slides: "https://findy.connpass.com/event/392431/"
+  },
+  {
+    title: "AIセキュリティの最前線 みんなの銀行とSysdigが実現する自律型クラウド防御",
     event: "AI Security Conference 2026",
     date: "2026-01",
     type: "Conference",
@@ -35,7 +83,14 @@ const talks: Talk[] = [
     description: "マルチクラウド（Google Cloud・AWS）環境での継続的なコスト最適化戦略を解説。サーバーレスアーキテクチャへの移行事例、技術選定の根拠、実装詳細、利用予測、予算計画について、実際のケーススタディを交えて発表。FinOpsの実践的な要素についても、チームの経験をもとに共有。",
     slides: "https://tokyo.serverlessdays.io/2024/speakers/detail-higaki.html"
   },
-  // TODO: 他の登壇実績を追加
+  {
+    title: "Google Cloud Best Practiceに学ぶ持続的コスト最適化サイクルの実践",
+    event: "iret・Google Cloud共催セミナー#6",
+    date: "2025-02",
+    type: "Webinar",
+    description: "Google Cloud Best Practiceに学ぶ持続的コスト最適化サイクルの実践。",
+    slides: "https://iret.media/145365"
+  },
 ];
 
 const typeColors = {

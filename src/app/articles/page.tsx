@@ -11,6 +11,22 @@ interface Article {
 
 const articles: Article[] = [
   {
+    title: "Qiita @keitah",
+    platform: "Qiita",
+    date: "2026-07",
+    description: "クラウド／Kubernetesセキュリティ、CNAPP、Falco、AIエージェントセキュリティに関する技術記事を継続的に公開。TFDrift-Falco、Remedify、whyq等のOSS記事を含む。",
+    link: "https://qiita.com/keitah",
+    tags: ["Kubernetes", "Falco", "CNAPP", "AI Agent Security"]
+  },
+  {
+    title: "Zenn @keitah0322",
+    platform: "Zenn",
+    date: "2026-10",
+    description: "Falco実践シリーズをはじめとする技術書（Books）と記事を公開。",
+    link: "https://zenn.dev/keitah0322",
+    tags: ["Falco", "Runtime Security", "Books"]
+  },
+  {
     title: "クラウド人図鑑 エピソード 6 – 檜垣慶太さん",
     platform: "Other",
     date: "2024-07",
