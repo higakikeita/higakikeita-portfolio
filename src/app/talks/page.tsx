@@ -20,6 +20,14 @@ const talks: Talk[] = [
     slides: "https://speakerdeck.com/keitah/1214-ai-ejento-ni-honban-o-makaserareru-ka-toudan-shiryou-shuusei-higaki"
   },
   {
+    title: "その構成図に、AIエージェントは描かれていますか？",
+    event: "アーキテクチャカンファレンス2026",
+    date: "2026-11",
+    type: "Conference",
+    description: "AIエージェントをアーキテクチャの一部として描き、権限と実行の設計を構成図の段階から考える。",
+    slides: "https://speakerdeck.com/keitah/archconf2026-sono-kouseizu-ni-ai-ejento-ha-egakare-te-imasu-ka-v43-2"
+  },
+  {
     title: "OWASP AI Agentic Top10に準拠するクラウドネイティブなガードレールの実践",
     event: "CloudNative Days Winter 2026",
     date: "2026-11",
@@ -58,6 +66,14 @@ const talks: Talk[] = [
     type: "Conference",
     description: "セキュリティの民主化時代の運用再設計とライフサイクル。SREとセキュリティの境界をどう引くか。",
     slides: "https://speakerdeck.com/keitah/sre-ha-doko-made-yaru-no-ka-sekyuriti-no-minshuka-jidai-no-unyou-saisekkei-raifusaikuru"
+  },
+  {
+    title: "AI時代のゼロデイ時代に備える ーDevSecOpsからRuntime防御へー",
+    event: "AWS Summit Japan 2026",
+    date: "2026-06",
+    type: "Lightning Talk",
+    description: "AI時代のゼロデイに備え、DevSecOpsからランタイム防御までをつなぐ実践。",
+    slides: "https://speakerdeck.com/keitah/sysdig-lt-aws-summit-2026-ver6-dot-1-fix2"
   },
   {
     title: "Build・Ship・Runで考えるサプライチェーン防御",
