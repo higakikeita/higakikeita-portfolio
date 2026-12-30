@@ -12,6 +12,14 @@ interface Talk {
 
 const talks: Talk[] = [
   {
+    title: "AIエージェントに本番を任せられるか 〜ランタイムから考える、AI時代のセキュリティ〜",
+    event: "OpenShift Lounge",
+    date: "2026-12",
+    type: "Conference",
+    description: "AIエージェントが本番環境を操作したとき、実際に何を実行し、どこへ通信し、どのファイルに触れたのかをランタイムで捉える考え方を、OpenShiftなどのKubernetes環境を例に解説。",
+    slides: "https://speakerdeck.com/keitah/1214-ai-ejento-ni-honban-o-makaserareru-ka-toudan-shiryou-shuusei-higaki"
+  },
+  {
     title: "OWASP AI Agentic Top10に準拠するクラウドネイティブなガードレールの実践",
     event: "CloudNative Days Winter 2026",
     date: "2026-11",
