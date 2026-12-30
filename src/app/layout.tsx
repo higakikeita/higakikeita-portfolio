@@ -3,7 +3,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Keita Higaki - Cloud Security & DevOps Engineer",
-  description: "Portfolio of Keita Higaki - Sysdig CSE, Cloud Security, DevSecOps, Kubernetes, Terraform, OSS Contributor",
+  description: "Portfolio of Keita Higaki - Cloud Security, DevSecOps, Kubernetes, Terraform, OSS Contributor",
+  alternates: {
+    types: {
+      "application/rss+xml": "https://higakikeita-portfolio.vercel.app/feed.xml",
+    },
+  },
 };
 
 export default function RootLayout({
